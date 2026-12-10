@@ -66,7 +66,7 @@
 
 The National Hockey League (NHL) is the premier professional ice hockey league in North America, comprised of 32 franchises across the United States and Canada. The NHL produces the Stanley Cup playoffs and is one of the major North American professional sports leagues. The NHL does not publish an officially documented developer portal; the league operates undocumented JSON endpoints used by its first-party web and mobile apps (api-web.nhle.com) and provides advanced statistics through NHL EDGE. Commercial data feeds are licensed through SMT, Sportradar, and other approved partners.
 
-**Areas:** Sports · Hockey · Entertainment · Professional League
+**Areas:** Sports · Hockey · Entertainment · Professional League · Tickets · Fantasy - Sports - Hockey - Entertainment - Professional League
 
 ## National Hockey League on APIs.io
 
@@ -107,6 +107,12 @@ Postman and Open Collection request collections.
 - [NHL Web Game Center Stats API](https://apis.io/collections/national-hockey-league/open-national-hockey-league-stats-api/)
 - [NHL Web Game Center Teams API](https://apis.io/collections/national-hockey-league/open-national-hockey-league-teams-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [National Hockey League API Rules](https://apis.io/rules/national-hockey-league/national-hockey-league-rules/)
+
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -119,21 +125,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.nhl.com/)
 - [Blog](https://www.nhl.com/news/)
+- [Terms of service](https://www.nhl.com/info/terms-of-service)
+- [Privacy policy](https://www.nhl.com/info/privacy-policy)
+- [GitHub](https://github.com/nhl)
 
 ## API Evangelist rating
 
-**Kin Score 15.3** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 17.5** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 42.1 |
-| Contract governance | 0.0 |
+| Contract quality | 47.8 |
+| Contract governance | 13.6 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 2.4 |
 | Access clarity | 0.0 |
 
-**Agent readiness 17.1** — agent-aware
+**Agent readiness 18.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -156,8 +165,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/national-hockey-league/](https://apis.io/providers/national-hockey-league/).
 
